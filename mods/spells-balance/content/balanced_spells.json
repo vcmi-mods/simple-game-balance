@@ -111,9 +111,13 @@
 			"none":{
 				"description":"{Misfortune}\n\nIncreases the Luck of friendly units in a small area by 2.",
 				"range": "0-1",
-				"effects" : {
-					"luck" : {
-						"val" : 2
+				"battleEffects" : {
+					"fortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : 2
+							}
+						}
 					}
 				}
 			},
@@ -121,9 +125,13 @@
 				"description":"{Misfortune}\n\nIncreases the Luck of friendly units in a small area by 2.",
 				
 				"range": "0-1",
-				"effects" : {
-					"luck" : {
-						"val" : 2
+				"battleEffects" : {
+					"fortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : 2
+							}
+						}
 					}
 				}
 			},
@@ -131,9 +139,13 @@
 				"description":"{Advanced Misfortune}\n\nIncreases the Luck of friendly units in a medium area by 3.",
 				
 				"range": "0-2",
-				"effects" : {
-					"luck" : {
-						"val" : 3
+				"battleEffects" : {
+					"fortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : 3
+							}
+						}
 					}
 				}
 			},
@@ -141,9 +153,13 @@
 				"description":"{Expert Misfortune}\n\nIncreases the Luck of all friendly units by 3.",
 				
 				"range": "X",
-				"effects" : {
-					"luck" : {
-						"val" : 3
+				"battleEffects" : {
+					"fortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : 3
+							}
+						}
 					}
 				}
 			}
@@ -158,9 +174,13 @@
 			"none":{
 				"description":"{Misfortune}\n\nLuck of enemy troops in a small area is reduced by 2.",
 				"range": "0-1",
-				"effects" : {
-					"luck" : {
-						"val" : -2
+				"battleEffects" : {
+					"misfortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : -2
+							}
+						}
 					}
 				}
 			},
@@ -168,9 +188,13 @@
 				"description":"{Misfortune}\n\nLuck of enemy troops in a small area is reduced by 2.",
 				
 				"range": "0-1",
-				"effects" : {
-					"luck" : {
-						"val" : -2
+				"battleEffects" : {
+					"misfortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : -2
+							}
+						}
 					}
 				}
 			},
@@ -178,9 +202,13 @@
 				"description":"{Advanced Misfortune}\n\nLuck of enemy troops in a medium area is reduced by 3.",
 				
 				"range": "0-2",
-				"effects" : {
-					"luck" : {
-						"val" : -3
+				"battleEffects" : {
+					"misfortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : -3
+							}
+						}
 					}
 				}
 			},
@@ -188,9 +216,13 @@
 				"description":"{Expert Misfortune}\n\nLuck of all enemy troops is reduced by 3.",
 				
 				"range": "X",
-				"effects" : {
-					"luck" : {
-						"val" : -3
+				"battleEffects" : {
+					"misfortune" : {
+						"bonus" : {
+							"luck" : {
+								"val" : -3
+							}
+						}
 					}
 				}
 			}
@@ -205,9 +237,13 @@
 			"none":{
 				"description":"{Mirth}\n\nIncreases the Morale of friendly units in a small area by 2.",
 				"range": "0-1",
-				"effects" : {
-					"morale" : {
-						"val" : 2
+				"battleEffects" : {
+					"mirth" : {
+						"bonus" : {
+							"morale" : {
+								"val" : 2
+							}
+						}
 					}
 				}
 			},
@@ -215,9 +251,13 @@
 				"description":"{Mirth}\n\nIncreases the Morale of friendly units in a small area by 2.",
 				
 				"range": "0-1",
-				"effects" : {
-					"morale" : {
-						"val" : 2
+				"battleEffects" : {
+					"mirth" : {
+						"bonus" : {
+							"morale" : {
+								"val" : 2
+							}
+						}
 					}
 				}
 			},
@@ -225,9 +265,13 @@
 				"description":"{Advanced Mirth}\n\nIncreases the Morale of friendly units in a medium area by 3.",
 				
 				"range": "0-2",
-				"effects" : {
-					"morale" : {
-						"val" : 3
+				"battleEffects" : {
+					"mirth" : {
+						"bonus" : {
+							"morale" : {
+								"val" : 3
+							}
+						}
 					}
 				}
 			},
@@ -235,9 +279,13 @@
 				"description":"{Expert Mirth}\n\nIncreases the Morale of all friendly units by 3.",
 				
 				"range": "X",
-				"effects" : {
-					"morale" : {
-						"val" : 3
+				"battleEffects" : {
+					"mirth" : {
+						"bonus" : {
+							"morale" : {
+								"val" : 3
+							}
+						}
 					}
 				}
 			}
@@ -252,9 +300,13 @@
 			"none":{
 				"description":"{Sorrow}\n\nMorale of enemy troops in a small area is reduced by 2.",
 				"range": "0-1",
-				"effects" : {
-					"morale" : {
-						"val" : -2
+				"battleEffects" : {
+					"sorrow" : {
+						"bonus" : {
+							"morale" : {
+								"val" : -2
+							}
+						}
 					}
 				}
 			},
@@ -262,9 +314,13 @@
 				"description":"{Sorrow}\n\nMorale of enemy troops in a small area is reduced by 2.",
 				
 				"range": "0-1",
-				"effects" : {
-					"morale" : {
-						"val" : -2
+				"battleEffects" : {
+					"sorrow" : {
+						"bonus" : {
+							"morale" : {
+								"val" : -2
+							}
+						}
 					}
 				}
 			},
@@ -272,9 +328,13 @@
 				"description":"{Advanced Sorrow}\n\nMorale of enemy troops in a medium area is reduced by 3.",
 				
 				"range": "0-2",
-				"effects" : {
-					"morale" : {
-						"val" : -3
+				"battleEffects" : {
+					"sorrow" : {
+						"bonus" : {
+							"morale" : {
+								"val" : -3
+							}
+						}
 					}
 				}
 			},
@@ -282,9 +342,13 @@
 				"description":"{Expert Sorrow}\n\nMorale of all enemy troops is reduced by 3.",
 				
 				"range": "X",
-				"effects" : {
-					"morale" : {
-						"val" : -3
+				"battleEffects" : {
+					"sorrow" : {
+						"bonus" : {
+							"morale" : {
+								"val" : -3
+							}
+						}
 					}
 				}
 			}
@@ -301,9 +365,13 @@
 				"description":"{Magic Mirror}\n\nEnemy spells cast on allied troop in a small area have a 50% chance of being redirected to a random enemy troop.",
 				
 				"range": "0-1",
-				"effects" : {
+				"battleEffects" : {
 					"magicMirror" : {
-						"val" : 50
+						"bonus" : {
+							"spellReflect" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},
@@ -312,9 +380,13 @@
 				"description":"{Magic Mirror}\n\nEnemy spells cast on allied troop in a small area have a 50% chance of being redirected to a random enemy troop.",
 				
 				"range": "0-1",
-				"effects" : {
+				"battleEffects" : {
 					"magicMirror" : {
-						"val" : 50
+						"bonus" : {
+							"spellReflect" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},
@@ -323,9 +395,13 @@
 				"description":"{Advanced Magic Mirror}\n\nEnemy spells cast on allied troop in a medium area have a 50% chance of being redirected to a random enemy troop.",
 				
 				"range": "0-2",
-				"effects" : {
+				"battleEffects" : {
 					"magicMirror" : {
-						"val" : 50
+						"bonus" : {
+							"spellReflect" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},
@@ -334,9 +410,13 @@
 				"description":"{Expert Magic Mirror}\n\nEnemy spells cast on all friendly troops have a 50% chance of being redirected to a random enemy troop.",
 				
 				"range" : "X",
-				"effects" : {
+				"battleEffects" : {
 					"magicMirror" : {
-						"val" : 50
+						"bonus" : {
+							"spellReflect" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			}
@@ -350,9 +430,13 @@
 				"description": "{Protection from Air}\n\nProtects friendly units in a medium area, reducing damage received from Air spells by 50%",
 				"cost": 7,
 				"range": "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectAir" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},
@@ -360,18 +444,26 @@
 				"description": "{Protection from Air}\n\nProtects friendly units in a medium area, reducing damage received from Air spells by 50%",
 				"cost": 5,
 				"range": "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectAir" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},
 			"advanced":{
 				"description": "{Protection from Air}\n\nProtects friendly units in a large area, reducing damage received from Air spells by 75%",
 				"range" : "0-3",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectAir" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			},			
@@ -379,9 +471,13 @@
 				"description": "{Expert Protection from Air}\n\nProtects all friendly units, reducing damage received from Air spells by 75%.",
 				"cost": 7,
 				"range" : "X",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectAir" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			}
@@ -395,9 +491,13 @@
 				"description": "{Protection from Fire}\n\nProtects friendly units in a medium area, reducing damage received from Fire spells by 50%",
 				"cost": 7,
 				"range" : "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectFire" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},	
@@ -405,9 +505,13 @@
 				"description": "{Protection from Fire}\n\nProtects friendly units in a medium area, reducing damage received from Fire spells by 50%",
 				"cost": 5,
 				"range" : "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectFire" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},	
@@ -415,9 +519,13 @@
 				"description": "{Protection from Fire}\n\nProtects friendly units in a large area, reducing damage received from Fire spells by 75%",
 				"cost": 5,
 				"range" : "0-3",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectFire" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			},			
@@ -425,9 +533,13 @@
 				"description": "{Expert Protection from Fire}\n\nProtects all friendly units, reducing damage received from Fire spells by 75%.",
 				"cost": 5,
 				"range" : "X",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectFire" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			}
@@ -440,9 +552,13 @@
 				"description": "{Protection from Water}\n\nProtects friendly units in a medium area, reducing damage received from Water spells by 50%",
 				"cost": 7,
 				"range" : "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectWater" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},	
@@ -450,9 +566,13 @@
 				"description": "{Protection from Water}\n\nProtects friendly units in a medium area, reducing damage received from Water spells by 50%",
 				"cost": 5,
 				"range" : "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectWater" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},	
@@ -460,9 +580,13 @@
 				"description": "{Protection from Water}\n\nProtects friendly units in a large area, reducing damage received from Water spells by 75%",
 				"cost": 5,
 				"range" : "0-3",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectWater" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			},			
@@ -470,9 +594,13 @@
 				"description": "{Expert Protection from Water}\n\nProtects all friendly units, reducing damage received from Water spells by 75%.",
 				"cost": 5,
 				"range" : "X",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectWater" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			}
@@ -485,9 +613,13 @@
 				"description": "{Protection from Earth}\n\nProtects friendly units in a medium area, reducing damage received from Earth spells by 50%",
 				"cost": 7,
 				"range" : "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectEarth" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},	
@@ -495,9 +627,13 @@
 				"description": "{Protection from Earth}\n\nProtects friendly units in a medium area, reducing damage received from Earth spells by 50%",
 				"cost": 5,
 				"range" : "0-2",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 50
+				"battleEffects" : {
+					"protectEarth" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			},		
@@ -505,9 +641,13 @@
 				"description": "{Protection from Earth}\n\nProtects friendly units in a large area, reducing damage received from Earth spells by 75%",
 				"cost": 5,
 				"range" : "0-3",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectEarth" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			},			
@@ -515,9 +655,13 @@
 				"description": "{Expert Protection from Earth}\n\nProtects all friendly units, reducing damage received from Earth spells by 75%.",
 				"cost": 5,
 				"range" : "X",
-				"effects" : {
-					"spellDamageReduction" : {
-						"val" : 75
+				"battleEffects" : {
+					"protectEarth" : {
+						"bonus" : {
+							"spellDamageReduction" : {
+								"val" : 75
+							}
+						}
 					}
 				}
 			}
@@ -528,34 +672,50 @@
 		"levels" : {
 			"none":{
 				"description": "Increases the selected friendly ranged unit's attack strength for ranged attacks by 4.",
-				"effects" : {
-					"primarySkill" : {
-						"val" : 4
+				"battleEffects" : {
+					"precision" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : 4
+							}
+						}
 					}
 				}
 			},
 			"basic":{
 				"description": "Increases the selected friendly ranged unit's attack strength for ranged attacks by 4.",
-				"effects" : {
-					"primarySkill" : {
-						"val" : 4
+				"battleEffects" : {
+					"precision" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : 4
+							}
+						}
 					}
 				}
 			},
 			"advanced":{
 				"description": "Increases the selected friendly ranged unit's attack strength for ranged attacks by 8.",
-				"effects" : {
-					"primarySkill" : {
-						"val" : 8
+				"battleEffects" : {
+					"precision" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : 8
+							}
+						}
 					}
 				}
 			},
 			"expert":{
 				"description": "Increases all friendly ranged unit's attack strength for ranged attacks by 8.",
 				"range" : "X",
-				"effects" : {
-					"primarySkill" : {
-						"val" : 8
+				"battleEffects" : {
+					"precision" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : 8
+							}
+						}
 					}
 				}
 			}
@@ -568,22 +728,58 @@
 				"description": "Target allied troop's attack rating is increased by 8 against behemoths, dragons and hydras.",
 				"cost": 12,
 				"power" : 8,
+				"battleEffects" : {
+					"slayer" : {
+						"bonus" : {
+							"slayer" : {
+								"val" : 8
+							}
+						}
+					}
+				},
 			},
 			
 			"basic":{
 				"description": "Target allied troop's attack rating is increased by 8 against behemoths, dragons and hydras.",
 				"cost": 10,
 				"power" : 8,
+				"battleEffects" : {
+					"slayer" : {
+						"bonus" : {
+							"slayer" : {
+								"val" : 8
+							}
+						}
+					}
+				},
 			},
 			"advanced":{
 				"description": "Target allied troop's attack rating is increased by 12 against behemoths, dragons, hydras, angels and devils",
 				"cost": 10,
 				"power" : 12,
+				"battleEffects" : {
+					"slayer" : {
+						"bonus" : {
+							"slayer" : {
+								"val" : 12
+							}
+						}
+					}
+				},
 			},
 			"expert":{
 				"description": "Target allied troop's attack rating is increased by 16 against behemoths, dragons, hydras, angels, devils and titans",
 				"cost": 10,
 				"power" : 16,
+				"battleEffects" : {
+					"slayer" : {
+						"bonus" : {
+							"slayer" : {
+								"val" : 16
+							}
+						}
+					}
+				},
 			}
 		}
 	},
@@ -592,59 +788,75 @@
 		"levels" : {
 			"none":{
 				"description": "Target, allied troop's attack, defense, and speed ratings are increased by 3.",
-				"effects" : {
-					"attack" : {
-						"val" : 3
-					},
-					"defence" : {
-						"val" : 3
-					},
-					"stacksSpeed" : {
-						"val" : 3
+				"battleEffects" : {
+					"prayer" : {
+						"bonus" : {
+							"attack" : {
+								"val" : 3
+							},
+							"defence" : {
+								"val" : 3
+							},
+							"stacksSpeed" : {
+								"val" : 3
+							}
+						}
 					}
 				}
 			},
 			
 			"basic":{
 				"description": "Target, allied troop's attack, defense, and speed ratings are increased by 3.",
-				"effects" : {
-					"attack" : {
-						"val" : 3
-					},
-					"defence" : {
-						"val" : 3
-					},
-					"stacksSpeed" : {
-						"val" : 3
+				"battleEffects" : {
+					"prayer" : {
+						"bonus" : {
+							"attack" : {
+								"val" : 3
+							},
+							"defence" : {
+								"val" : 3
+							},
+							"stacksSpeed" : {
+								"val" : 3
+							}
+						}
 					}
 				}
 			},
 			"advanced":{
 				"description": "Target, allied troop's attack, defense, and speed ratings are increased by 5.",
-				"effects" : {
-					"attack" : {
-						"val" : 5
-					},
-					"defence" : {
-						"val" : 5
-					},
-					"stacksSpeed" : {
-						"val" : 5
+				"battleEffects" : {
+					"prayer" : {
+						"bonus" : {
+							"attack" : {
+								"val" : 5
+							},
+							"defence" : {
+								"val" : 5
+							},
+							"stacksSpeed" : {
+								"val" : 5
+							}
+						}
 					}
 				}
 			},
 			"expert":{
 				"range" : "X",
 				"description": "All allied troop's attack, defense, and speed ratings are increased by 5.",
-				"effects" : {
-					"attack" : {
-						"val" : 5
-					},
-					"defence" : {
-						"val" : 5
-					},
-					"stacksSpeed" : {
-						"val" : 5
+				"battleEffects" : {
+					"prayer" : {
+						"bonus" : {
+							"attack" : {
+								"val" : 5
+							},
+							"defence" : {
+								"val" : 5
+							},
+							"stacksSpeed" : {
+								"val" : 5
+							}
+						}
 					}
 				}
 			}
@@ -655,33 +867,49 @@
 		"levels" : {
 			"none": {
 				"description": "{Disrupting Ray}\n\nReduces the selected enemy unit's defense strength by 3. A single enemy may be targeted multiple times by this spell.",
-				"cumulativeEffects" : {
-					"primarySkill" : {
-						"val" : -3
+				"battleEffects" : {
+					"disruptingRay" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : -3
+							}
+						}
 					}
 				}
 			},
 			"base" : {
 				"description": "{Disrupting Ray}\n\nReduces the selected enemy unit's defense strength by 3. A single enemy may be targeted multiple times by this spell.",
-				"cumulativeEffects" : {
-					"primarySkill" : {
-						"val" : -3
+				"battleEffects" : {
+					"disruptingRay" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : -3
+							}
+						}
 					}
 				}
 			},
 			"advanced" : {
 				"description": "{Advanced Disrupting Ray}\n\nReduces the selected enemy unit's defense strength by 5. A single enemy may be targeted multiple times by this spell.",
-				"cumulativeEffects" : {
-					"primarySkill" : {
-						"val" : -5
+				"battleEffects" : {
+					"disruptingRay" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : -5
+							}
+						}
 					}
 				}
 			},
 			"expert" : {
 				"description": "{Expert Disrupting Ray}\n\nReduces the selected enemy unit's defense strength by 7. A single enemy may be targeted multiple times by this spell.",
-				"cumulativeEffects" : {
-					"primarySkill" : {
-						"val" : -7
+				"battleEffects" : {
+					"disruptingRay" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : -7
+							}
+						}
 					}
 				}
 			}
@@ -692,34 +920,50 @@
 		"levels" : {
 			"none": {
 				"description": "{Fire Shield}\n\n25% of hand-to-hand damage inflicted on target, allied troop is counter-inflicted on attackers of the troop.",
-				"effects" : {
+				"battleEffects" : {
 					"fireShield" : {
-						"val" : 20
+						"bonus" : {
+							"eventTrigger" : {
+								"val" : 20
+							}
+						}
 					}
 				}
 			},
 			"base" : {
 				"description": "{Fire Shield}\n\n25% of hand-to-hand damage inflicted on target, allied troop is counter-inflicted on attackers of the troop.",
-				"effects" : {
+				"battleEffects" : {
 					"fireShield" : {
-						"val" : 20
+						"bonus" : {
+							"eventTrigger" : {
+								"val" : 20
+							}
+						}
 					}
 				}
 			},
 			"advanced" : {
 				"description": "{Advanced Fire Shield}\n\n30% of hand-to-hand damage inflicted on target, allied troop is counter-inflicted on attackers of the troop.",
-				"effects" : {
+				"battleEffects" : {
 					"fireShield" : {
-						"val" : 30
+						"bonus" : {
+							"eventTrigger" : {
+								"val" : 30
+							}
+						}
 					}
 				}
 			},
 			"expert" : {
 				"description": "{Expert Fire Shield}\n\n35% of hand-to-hand damage inflicted on target, allied troop is counter-inflicted on attackers of the troop.",
 				"range": "X",
-				"effects" : {
+				"battleEffects" : {
 					"fireShield" : {
-						"val" : 40
+						"bonus" : {
+							"eventTrigger" : {
+								"val" : 40
+							}
+						}
 					}
 				}
 			}
